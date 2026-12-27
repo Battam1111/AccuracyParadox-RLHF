@@ -70,4 +70,4 @@ This study challenges the prevailing assumption that higher reward model accurac
 ```
 
 ## 7. Contact
-For questions or collaborations, please contact us at <yan-jun.chen@connect.polyu.hk>.
+For questions or collaborations, please contact [Yanjun Chen](https://battam1111.github.io/) at <yan-jun.chen@connect.polyu.hk>.
