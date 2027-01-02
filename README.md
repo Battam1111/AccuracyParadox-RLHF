@@ -2,6 +2,8 @@
 
 # The Accuracy Paradox in RLHF: When Better Reward Models Don't Yield Better Language Models
 
+The paper links to [EIT-NLP/AccuracyParadox-RLHF](https://github.com/EIT-NLP/AccuracyParadox-RLHF). This is the same code, kept in the first author's account.
+
 ![QA-FEEDBACK](https://img.shields.io/badge/Dataset-QA--FEEDBACK-blue)
 ![ASQA](https://img.shields.io/badge/Dataset-ASQA-blue)
 
